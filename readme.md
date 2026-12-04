@@ -1,5 +1,8 @@
 # uSync.Hangfire
 
+[![uSync.Hangfire versions](https://releases.jumoo.co.uk/badges/versions/uSync.Hangfire.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Hangfire)
+[![uSync.Hangfire downloads](https://releases.jumoo.co.uk/badges/downloads/uSync.Hangfire.svg)](https://www.nuget.org/packages/uSync.Hangfire)
+
 Run [uSync](https://usync.dev) operations as scheduled Hangfire background jobs inside Umbraco.
 
 ## Packages
